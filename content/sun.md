@@ -52,7 +52,9 @@ Diameter | ~109 Earths | 1.39 million km
   "ylabel": "Mentions (placeholder)",
   "note": "PLACEHOLDER DATA: replace data/sample-fame.csv with the group's real numbers.",
   "source": "[your source]"
-
+}
+```
+```chart
 {
   "type": "scatter",
   "data": "data/section2_graph1.csv"
@@ -63,7 +65,6 @@ Diameter | ~109 Earths | 1.39 million km
   "ylabel": "Mentions (placeholder)",
   "note": "PLACEHOLDER DATA: replace data/sample-fame.csv with the group's real numbers.",
   "source": "[your source]"
-
 ```
 ### Image with caption
 
