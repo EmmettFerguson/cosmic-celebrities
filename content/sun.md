@@ -9,9 +9,9 @@ kicker: THE SUN · START HERE
 
 Why are things popular? Is it a bright color, unique shape, striking portrait, or some intangible hook that attracts us? We may define beauty differently, but despite our preferences, do we tend to chase patterns that reveal common inclinations in our perception? Through astronomy, we hope to understand what influences popularity. 
 
-From ancient star charts to the night sky above rural scapes, we have been entranced by the universe’s stunning colors, dramatic appearances, and beautiful forms. Some celestial bodies are more colorful than others; some are more researched than others; some are more Earth-like than others. So, with our astronomers, resources, and media attention devoted to those objects, what makes an astronomical body popular?
+From ancient star charts to the night sky above rural scapes, we have been entranced by the universe’s stunning colors, dramatic appearances, and beautiful forms. Some celestial bodies are more colorful than others; some are more researched than others; some are more Earth-like than others. So, with our astronomers, resources, and media attention devoted to those objects, *what makes an astronomical body popular?*
 
-Popularity is complicated, though; what makes an object popular? How do you compare objects routinely boasting thousands of views to ones with momentary spotlight? The Lemon Slice Nebula, which was named after a discolored image, has two views depending on which imaging technique is used. Its viewcounts spiked by over 200% on a random Wednesday, and its name is much more cohesive than another nebula like SNR G126.2+01.6. So, how do we measure its popularity? 
+Popularity is complicated, though; what makes an object popular? How do you compare objects routinely boasting thousands of views to ones with momentary spotlight? The Lemon Slice Nebula, which was named after a discolored image, has two views depending on which imaging technique is used. Its viewcounts spiked by over 200% on a random Wednesday, and its name is much more cohesive than another nebula like SNR G126.2+01.6. So, *how do we measure its popularity?*
 
 *Insert Images of Lemon Slice Nebula and SNR G126.2+01.6*
 
@@ -21,7 +21,7 @@ Our investigation initially considered the tangible factors: image coloring, obj
 
 Our research hit many roadblocks—every one explanation had exceptions and many objects did not have enough data sets—but pulling apart the data revealed some surprising results. 
 
-So, what makes an object a celestial celebrity? It's complicated. 
+So, *what makes an object a celestial celebrity?* It's complicated. 
 
 Longer notes can be written at the bottom of the file and pointed to by name, like this [[second example|^long-note]].
 
