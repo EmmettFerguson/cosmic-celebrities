@@ -43,8 +43,8 @@ Diameter | ~109 Earths | 1.39 million km
 
 ```chart
 {
-  "type": "bar",
-  "data": "data/sample-fame.csv",
+  "type": "scatter",
+  "data": "data/section2_graph2.csv",
   "x": "object",
   "y": "mentions",
   "highlight": "Saturn",
