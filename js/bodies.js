@@ -24,7 +24,7 @@ export const BODIES = [
     radius: 3.6,  orbit: 56,  texture: 'textures/2k_jupiter.jpg',          tilt: 0.05 },
   { slug: 'saturn',  name: 'Saturn',  page: true, tagline: 'The Science',
     radius: 3.0,  orbit: 74,  texture: 'textures/2k_saturn.jpg',           tilt: 0.47, rings: true },
-  { slug: 'titan',   name: 'Titan',   page: true, tagline: 'The Feedback',
+  { slug: 'titan',   name: 'Titan',   page: false,
     radius: 0.55, orbit: 7.5, parent: 'saturn', texture: 'procedural:titan', moonLabel: true },
   { slug: 'uranus',  name: 'Uranus',  page: true, tagline: 'Limitations',
     radius: 2.0,  orbit: 90,  texture: 'textures/2k_uranus.jpg',           tilt: 1.71 },
@@ -45,7 +45,7 @@ export const BELTS = [
 ];
 
 // Betelgeuse distant star (label-only)
-export const BETELGEUSE = { name: 'Betelgeuse', note: '~550 light-years away · not to scale', position: [-300, -20, -420] };
+export const BETELGEUSE = { name: 'Proxima Centari', note: '4.25 light-years away · not to scale', position: [-300, -20, -420], page: true };
 
 export const PAGES = BODIES.filter(b => b.page);
 export const bySlug = Object.fromEntries(BODIES.map(b => [b.slug, b]));
