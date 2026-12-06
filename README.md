@@ -1,19 +1,16 @@
 # Cosmic Celebrities · Cornell Data Journal
 
 An interactive article built as a 3D solar system. Each celebrity (the Sun, the planets
-and Titan) holds one page of the article. Clicking one flies the camera in, with the
+and Proxima Centari) contains a page of the article. Clicking one flies the camera in, with the
 body on the left and the text on the right. Readers start on the Sun page.
 
 **Live site:** https://emmettferguson.github.io/cosmic-celebrities/
 
 ---
 
-## Editing the article (no coding needed)
+## Editing the article
 
-Every page is one Markdown file in [`content/`](content/). Edit it right on GitHub:
-open the file, click the pencil icon, change the text, then click **Commit changes**.
-The live site updates about a minute later.
-
+Each page is one Markdown file in [`content/`](content/). 
 | Page | File |
 |---|---|
 | 01 Sun (intro, title, byline) | `content/sun.md` |
@@ -24,9 +21,9 @@ Each file begins with a short header between `---` lines:
 
 ```
 ---
-title: The Ringed Diva          ← optional; defaults to the tagline in js/bodies.js
+title: The Science          ← optional; defaults to the tagline in js/bodies.js
 deck: One-line summary under the headline
-byline: By Jane Doe and John Roe · Cornell Data Journal
+byline: By Emmett Ferguson and Elinor Tu · Cornell Data Journal
 ---
 ```
 
@@ -85,8 +82,8 @@ Put the file in [`img/`](img/), then:
 
 ---
 
-## Changing the solar system itself
-[`js/bodies.js`](js/bodies.js) is the single config: names, hover taglines, sizes,
+## Changing the solar system
+[`js/bodies.js`](js/bodies.js) is the config with names, hover taglines, sizes,
 orbits, and which objects are clickable pages (`page: true`) or label-only.
 
 ## Previewing locally
