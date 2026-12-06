@@ -1,35 +1,29 @@
 ---
-title: Cosmic Celebrities
-deck: What is Popularity? Why is space so popular? 
+title: Comparing Cosmic Celebrities
+deck: What is Popularity? 
 byline: By Elinor Tu, Maya Dixit, Emmett Ferguson, Saanvi Movva, Sophia Wang · Cornell Data Journal
 kicker: THE SUN · START HERE
 ---
 
 ### Introduction
 
-Why are things popular? Is it a bright color, unique shape, striking portrait, or some intangible hook that attracts us? We may define beauty differently, but despite our preferences, do we tend to chase patterns—the same properties, the same views—that reveal common inclinations in our perception?
+Why are things popular? Is it a bright color, unique shape, striking portrait, or some intangible hook that attracts us? We may define beauty differently, but despite our preferences, do we tend to chase patterns that reveal common inclinations in our perception? Through astronomy, we hope to understand what influences popularity. 
 
-We hope to unravel the mysteries shrouding popularity through astronomy. From ancient star charts to the night sky above rural scapes, the universe has encapsulated us with its stunning colors, dramatic appearances, and beautiful forms; astronomy's unwavering popularity and awe striking beauty inspired us to understand: how is the popularity of astronomical objects impacted? Are there patterns in these impacts? What makes an object perpetually popular? What causes extreme spikes in popularity? 
+From ancient star charts to the night sky above rural scapes, we have been entranced by the universe’s stunning colors, dramatic appearances, and beautiful forms. Some celestial bodies are more colorful than others; some are more researched than others; some are more Earth-like than others. So, with our astronomers, resources, and media attention devoted to those objects, what makes an astronomical body popular?
 
-Popularity is complicated, though; how do you measure what is popular? How do you sift through objects routinely boasting thousands of views to ones with momentary spotlights? What do people actually see; is it different from what we think they see? Objects like the The Lemon Slice Nebula, which was named after a discolored image, has two views depending on which imaging technique is used, its viewcounts spiked by over 200% on a random Wednesday, and its name is much more cohesive than another nebula like NGC 1999. So how should we measure its popularity? 
+Popularity is complicated, though; what makes an object popular? How do you compare objects routinely boasting thousands of views to ones with momentary spotlight? The Lemon Slice Nebula, which was named after a discolored image, has two views depending on which imaging technique is used. Its viewcounts spiked by over 200% on a random Wednesday, and its name is much more cohesive than another nebula like SNR G126.2+01.6. So, how do we measure its popularity? 
 
-We sought out our answers through quantifying popularities across time and analyzing how properties, events, and media impacted various objects’ viewcounts. We quantified popularity through the number of views an object’s Wikipedia page received through pageview analytics [[View | Which we may denote as 'veiws' through the rest of the article]], analyzing the frequency, consistency, and spikes in viewcounts over a span of several years. Our investigation initially focused on discovering if assigned characteristics and natural attributes affected the popularity of an object, considering tangible factors: did image coloring, object names, or physical properties impact celestial popularity?
+*Insert Images of Lemon Slice Nebula and SNR G126.2+01.6*
 
-We later guided our research through less tangible factors. Through manually selecting Science Olympiad seasons [[Science Olympiad | Science Olympiad is a grade school competition where students compete in events centered around scientific fields of study, such as astronomy.]]
-, graphs for objects with ‘spikes,’ [[Spikes|We defined an object with a ‘spike’ to be an object whose view count surged by over 250% in one week
-]]  and Social Media posts we tried to decipher which types of events or content bolstered popularity and why.
+We measured an object’s popularity through the number of views its Wikipedia page received over a span of several years through [[pageview analytics | [Pageview Analysis](https://pageviews.wmcloud.org/) provided us with charts of a wikipedia page's view counts over time]]. We analyzed how properties, events, and media attention impacted various objects’ popularities through frequency, consistency, and spikes in view counts. 
 
-Our research routinely increased in complexity—every one explanation had exceptions or contradictions. Many trends we considered subverted our expectations. Many objects did not have large enough view pools to pull from—and we ultimately uncovered that no one factor can determine the popularity of an object. Rather, it was the combination of scientific events, physical anomalies, and social spotlights that culminated into the complicated science of celestial popularity.
+Our investigation initially considered the tangible factors: image coloring, object names, and physical properties. After, we guided our research through less tangible factors: manually selected [[Science Olympiad | Science Olympiad is a grade school competition where students compete in events centered around scientific fields of study, such as astronomy.]] seasons, graphs for objects with ‘spikes,’ and Social Media posts. Using these methods, we deciphered which types of events or content bolstered popularity and why.
 
+Our research hit many roadblocks—every one explanation had exceptions and many objects did not have enough data sets—but pulling apart the data revealed some surprising results. 
 
-
-In the Markdown file, write two opening square brackets, the term, a vertical bar, the note, then two closing square brackets (see README). Notes can include **formatting** and [links](https://science.nasa.gov/sun/).]] opens a footnote when you click it.
+So, what makes an object a celestial celebrity? It's complicated. 
 
 Longer notes can be written at the bottom of the file and pointed to by name, like this [[second example|^long-note]].
-
-## A demo of the building blocks
-
-*(Delete this section when the real text goes in. It shows each kind of graph your group can use.)*
 
 ### Stat cards
 
