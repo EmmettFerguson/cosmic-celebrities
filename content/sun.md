@@ -43,7 +43,7 @@ Diameter | ~109 Earths | 1.39 million km
 
 ```chart
 {
-  "type": "scatter",
+  "type": "bar",
   "data": "data/section2_graph2.csv",
   "x": "object",
   "y": "mentions",
@@ -54,7 +54,19 @@ Diameter | ~109 Earths | 1.39 million km
   "source": "[your source]"
 }
 ```
-
+```chart2
+{
+  "type": "scatter",
+  "data": "data/section2_graph1.csv"
+  "x": "object",
+  "y": "mentions",
+  "highlight": "Saturn",
+  "title": "Sample chart · placeholder numbers",
+  "ylabel": "Mentions (placeholder)",
+  "note": "PLACEHOLDER DATA: replace data/sample-fame.csv with the group's real numbers.",
+  "source": "[your source]"
+}
+```
 ### Image with caption
 
 ![Sample figure: put your own PNG or SVG in the img/ folder](img/sample-figure.svg "Source: [credit line]")
