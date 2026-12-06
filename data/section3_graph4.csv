@@ -1,0 +1,3 @@
+planet,start,end,date,views,normal,times_normal,recovered,label,labeled
+Mars,2015-09-27,2015-10-01,2015-09-29,264936,4966,22.4,False,Signs were found that water once flowed on Mars,TRUE
+Mars,2021-02-24,2021-02-28,2021-02-26,201779,4966,19.4,False,NASA's Preserverance Rover lands and spends its' first days on Mars,TRUE
