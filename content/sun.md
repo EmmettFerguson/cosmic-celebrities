@@ -14,8 +14,6 @@ From ancient star charts to the night sky above rural scapes, we have been entra
 Popularity is complicated, though; what makes an object popular? How do you compare objects routinely boasting thousands of views to ones with momentary spotlight? The Lemon Slice Nebula, which was named after a discolored image, has two views depending on which imaging technique is used. Its viewcounts spiked by over 200% on a random Wednesday, and its name is much more cohesive than another nebula like SNR G126.2+01.6. So, *how do we measure its popularity?*
 
 ![Figure 1: The Lemon Slice Nebula](img/Intro_1.svg "Source: [Credit_Line] ")
-.
-![Figure 2: SNR G126.2+01.6](img/figure_2.svg "Source: [Credit Line] ")
 
 
 We measured an object’s popularity through the number of views its Wikipedia page received over a span of several years through [[pageview analytics | [Pageview Analysis](https://pageviews.wmcloud.org/) provided us with charts of a wikipedia page's view counts over time]]. We analyzed how properties, events, and media attention impacted various objects’ popularities through frequency, consistency, and spikes in view counts. 
