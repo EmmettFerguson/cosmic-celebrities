@@ -1,7 +1,7 @@
 ---
 title: Comparing Cosmic Celebrities
 deck: What is Popularity? 
-byline: By **Elinor Tu**, Maya Dixit, Emmett Ferguson, Saanvi Movva, Sophia Wang · Cornell Data Journal
+byline: By Elinor Tu, Maya Dixit, Emmett Ferguson, Saanvi Movva, Sophia Wang · Cornell Data Journal
 kicker: THE SUN · START HERE
 ---
 
