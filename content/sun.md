@@ -20,7 +20,7 @@ We measured an object’s popularity through the number of views its Wikipedia p
 
 ![Figure 2: SNR G126.2+01.6](img/figure_2.svg "Source: [Credit Line] ")
 
-Our investigation initially considered the tangible factors: image coloring, object names, and physical properties. After, we guided our research through less tangible factors: manually selected [[Science Olympiad | Science Olympiad is a grade school competition where students compete in events centered around scientific fields of study, such as astronomy.]] seasons, graphs for objects with ‘spikes,’ and Social Media posts. Using these methods, we deciphered which types of events or content bolstered popularity and why.
+Our investigation initially considered the tangible factors: image coloring, object names, and physical properties. After, we guided our research through less tangible factors: manually selected [[Science Olympiad | Science Olympiad is a grade school competition where students compete in events centered around scientific fields of study, such as astronomy.]] seasons, graphs for objects with [['spike | We defined an object with a ‘spike’ to be an object whose view count surged by over 250% in one week]] and [[Social Media Posts | Our scope includes a batch of hand selected YouTube videos, though we did extend to some studies of instagram reels as well. Perhaps the team had too much fun scrolling during that segment, though.] Using these methods, we deciphered which types of events or content bolstered popularity and why.
 
 Our research hit many roadblocks—every one explanation had exceptions and many objects did not have enough data sets—but pulling apart the data revealed some surprising results. 
 
