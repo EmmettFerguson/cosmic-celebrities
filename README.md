@@ -71,7 +71,36 @@ Put the data in a CSV file in [`data/`](data/), then add:
 ````
 - `type`: `bar`, `barh` (horizontal bars), `line` or `scatter`
 - `y` can be a list for several series: `"y": ["2020", "2025"]` (a legend appears automatically)
-- Optional: `xlabel`, `ylabel`, `unit` (shown on hover), `note`, `height` (pixels)
+- Optional: `xlabel`, `ylabel`, `unit` (shown on hover), `note`, `height` (pixels), `logy` / `logx` (log axes)
+
+**Colors.** Series are colored in a fixed order: light blue, purple, medium blue (then orange
+and teal if a chart has more than three). Override per chart with `"colors": ["#8FD0FF", ...]`.
+- `"color": "group"` splits the rows into one colored series per value of that column
+  (add `"order": ["most viewed", "middle", "least viewed"]` to fix the legend order).
+- `"filter": {"property": "Planet radius (Earth radii)"}` keeps only matching rows.
+
+**Stacked bars.** Add `"stack": true` to a bar chart with several `y` columns.
+
+**Stacked histograms.** Use `"type": "histogram"` and name the raw-value column(s) in `values`:
+````
+```chart
+{
+  "type": "histogram",
+  "data": "data/section3_graph1.csv",
+  "values": ["Non-Scioly Stars", "Scioly Stars"],
+  "bins": 25,
+  "xlabel": "log10 pageviews"
+}
+```
+````
+Or one value column split by a category: `"values": "value", "color": "research_tier"`.
+Options: `bins` (default 20) or `binWidth`, `min` / `max`, and `"stack": false` to overlap
+the series semi-transparently instead of stacking them.
+
+**Labeling points with names.** `"label": "name_only"` names the column holding each point's
+name (always shown on hover). Choose which points get a visible label with either
+`"labelSet": ["Ceres", "Vesta", "Pallas"]` or `"labelIf": "labeled"` (a True/False column).
+With neither, every point is labeled. `"labelPosition"` moves scatter labels (default `top center`).
 - Every chart gets hover values and a **Data table** toggle for accessibility.
 
 ### Images
