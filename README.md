@@ -97,6 +97,16 @@ Or one value column split by a category: `"values": "value", "color": "research_
 Options: `bins` (default 20) or `binWidth`, `min` / `max`, and `"stack": false` to overlap
 the series semi-transparently instead of stacking them.
 
+**Highlighting a range.** Works on scatter, line, bar and histogram charts:
+````
+"highlightRange": { "x": [5, 7], "label": "5–7 letter names" }
+````
+- `x` shades a vertical band, `y` a horizontal band, and both together shade a box.
+- Points or bars outside the range fade back. Add `"fade": false` to keep them full color.
+- `label` (optional) is printed above the band.
+- For several ranges, give a list: `"highlightRange": [{ "x": [3, 4] }, { "x": [8, 9] }]`.
+- On log axes, write the numbers as they appear on the axis (e.g. `[100000, 2000000]`).
+
 **Labeling points with names.** `"label": "name_only"` names the column holding each point's
 name (always shown on hover). Choose which points get a visible label with either
 `"labelSet": ["Ceres", "Vesta", "Pallas"]` or `"labelIf": "labeled"` (a True/False column).

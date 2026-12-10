@@ -166,6 +166,7 @@ async function drawChart(fig, spec) {
   else if (isBar || hist) layout.xaxis.showgrid = false;
   if (spec.logy) layout.yaxis.type = 'log';
   if (spec.logx) layout.xaxis.type = 'log';
+  if (spec.highlightRange) highlightRanges(spec, traces, layout);
 
   fig.innerHTML =
     (spec.title ? `<figcaption class="chart-title">${esc(spec.title)}</figcaption>` : '') +
@@ -175,6 +176,41 @@ async function drawChart(fig, spec) {
     `<tbody>${table.body.map(r => `<tr>${r.map(v => `<td>${esc(v ?? '')}</td>`).join('')}</tr>`).join('')}</tbody></table></details>`;
 
   await Plotly.newPlot(fig.querySelector('.chart-plot'), traces, layout, { displayModeBar: false, responsive: true });
+}
+
+// "highlightRange": { "x": [a, b], "y": [c, d], "label": "…" } (or a list of them).
+// Shades the band (x only, y only, or a box when both are given) and fades every
+// point or bar that falls outside all the bands. "fade": false keeps everything full color.
+function highlightRanges(spec, traces, layout) {
+  const ranges = [].concat(spec.highlightRange);
+  const lo = r => Math.min(...r), hi = r => Math.max(...r);
+  // On log axes Plotly wants shapes in data units but annotations in log10 units.
+  const ax = (log, v) => log ? Math.log10(v) : v;
+  layout.shapes = [];
+  layout.annotations = [];
+  for (const r of ranges) {
+    layout.shapes.push({
+      type: 'rect', layer: 'below',
+      xref: r.x ? 'x' : 'paper', x0: r.x ? lo(r.x) : 0, x1: r.x ? hi(r.x) : 1,
+      yref: r.y ? 'y' : 'paper', y0: r.y ? lo(r.y) : 0, y1: r.y ? hi(r.y) : 1,
+      fillcolor: 'rgba(166,107,240,0.14)', line: { color: 'rgba(166,107,240,0.55)', width: 1, dash: 'dot' },
+    });
+    if (r.label) layout.annotations.push({
+      text: esc(r.label), showarrow: false,
+      xref: r.x ? 'x' : 'paper', x: r.x ? ax(spec.logx, (lo(r.x) + hi(r.x)) / 2) : 0.5,
+      yref: r.y ? 'y' : 'paper', y: r.y ? ax(spec.logy, hi(r.y)) : 1, yanchor: 'bottom',
+      font: { color: '#C9C3FA', size: 10, family: 'IBM Plex Mono, monospace' },
+    });
+  }
+  if (ranges.some(r => r.label)) layout.margin.t = Math.max(layout.margin.t, 24);
+  if (spec.fade === false) return;
+
+  const within = (v, r) => !r || (typeof v === 'number' && v >= lo(r) && v <= hi(r)) || typeof v !== 'number';
+  for (const t of traces) {
+    const op = t.x.map((x, i) => ranges.some(r => within(x, r.x) && within(t.y[i], r.y)) ? 1 : 0.25);
+    t.marker = { ...t.marker, opacity: op };
+    if (t.text) t.textfont = { ...t.textfont, color: op.map(o => o === 1 ? INK : 'rgba(242,241,250,0.3)') };
+  }
 }
 
 async function fetchOk(url) {
